@@ -22,6 +22,8 @@ const ogImageUrl = new URL(ogImage.src, Astro.url);
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- One fixed design: stops mobile browsers (Edge, Chrome, Samsung Internet) from auto-darkening it -->
+    <meta name="color-scheme" content="only light" />
 
     <title>{title ? `${title} - ` : ""} PyCon CZ 27, 16–18 April 2027, Pilsen</title>
 
